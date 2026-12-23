@@ -70,6 +70,7 @@
 | [1980-find-unique-binary-string](https://github.com/anushka2566/leetcode_solutions/tree/master/1980-find-unique-binary-string) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/anushka2566/leetcode_solutions/tree/master/2075-decode-the-slanted-ciphertext) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/anushka2566/leetcode_solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2262-total-appeal-of-a-string](https://github.com/anushka2566/leetcode_solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/anushka2566/leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/anushka2566/leetcode_solutions/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/anushka2566/leetcode_solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -127,6 +128,7 @@
 | [1871-jump-game-vii](https://github.com/anushka2566/leetcode_solutions/tree/master/1871-jump-game-vii) |
 | [1872-stone-game-viii](https://github.com/anushka2566/leetcode_solutions/tree/master/1872-stone-game-viii) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/anushka2566/leetcode_solutions/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
+| [2262-total-appeal-of-a-string](https://github.com/anushka2566/leetcode_solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/anushka2566/leetcode_solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2463-minimum-total-distance-traveled](https://github.com/anushka2566/leetcode_solutions/tree/master/2463-minimum-total-distance-traveled) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/anushka2566/leetcode_solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -454,6 +456,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/anushka2566/leetcode_solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1980-find-unique-binary-string](https://github.com/anushka2566/leetcode_solutions/tree/master/1980-find-unique-binary-string) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/anushka2566/leetcode_solutions/tree/master/2196-create-binary-tree-from-descriptions) |
+| [2262-total-appeal-of-a-string](https://github.com/anushka2566/leetcode_solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/anushka2566/leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 | [2615-sum-of-distances](https://github.com/anushka2566/leetcode_solutions/tree/master/2615-sum-of-distances) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/anushka2566/leetcode_solutions/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
